@@ -42,7 +42,7 @@
 <svg preserveaspectratio="none" viewbox="0 0 1000 1000"><path d="M0,1005S175,995,500,995s500,5,500,5V0H0Z"></path></svg>
 <div class="m-loader__word"><span>A</span><span>L</span><span>X</span></div>
 </div>
-<script>try{if(sessionStorage.getItem("alxSeen")||matchMedia("(max-width: 820px), (pointer: coarse)").matches){var _l=document.querySelector(".m-loader");_l&&_l.remove();}else sessionStorage.setItem("alxSeen","1");}catch(e){}</script>
+<script>(function(){var l=document.querySelector(".m-loader");if(!l)return;try{var n=performance.getEntriesByType("navigation")[0];if(sessionStorage.getItem("alxSeen")&&!(n&&n.type==="reload"))l.remove();else sessionStorage.setItem("alxSeen","1");}catch(e){}})();</script><script>(function(){var l=document.querySelector(".m-loader");if(!l||!document.documentElement.classList.contains("js-motion")||!window.Promise)return;try{var x=document.createElement("canvas"),g=x.getContext("webgl2");if(!g)return;var z=g.getExtension("WEBGL_lose_context");z&&z.loseContext();}catch(e){return;}window.alxLogo3D=new Promise(function(ok,no){var s=document.createElement("script");s.src="alx-logo3d.js";s.onerror=no;s.onload=function(){var t=0;(function go(){if(window.gsap)alxLogo3DLib.mount(l).then(ok,no);else if(t++<200)setTimeout(go,25);else no();})();};document.head.appendChild(s);});window.alxLogo3D.catch(function(){});})();</script>
 <!-- Cursor -->
 <div aria-hidden="true" class="m-cursor is-hidden"></div>
 <div aria-hidden="true" class="m-cursor-text">View<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg></div>

@@ -1487,6 +1487,8 @@ a.m-filter[aria-current] { background: var(--m-black); border-color: var(--m-bla
   .alx-spec5 .m-specbar__item:nth-child(4) { grid-column: span 4; padding-left: 0; border-left: 0; }
   .alx-spec5 .m-specbar__item:nth-child(5) { padding-left: 24px; border-left: 1px solid var(--m-border); }
 }
+.m-loader svg { left: -12px; top: -12px; width: calc(100vw + 24px); height: calc(110vh + 12px); overflow: visible; }
+.m-loader svg path { stroke: var(--m-base); stroke-width: 10px; vector-effect: non-scaling-stroke; }
 .m-cs__card--dark .m-cs__label, .m-filter[aria-pressed="true"] sup { color: #7FD6FA; }
 @media (max-width: 1199px) { .s3-page .s3-hero__foot { margin-top: 28px; } }
 body .s3-head__t em, body .s3-team__t em, body .s3-blog__t2 em, body .oma-who__h3 em { color: #0585BA; }

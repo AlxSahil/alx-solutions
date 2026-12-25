@@ -486,9 +486,11 @@
     }
     var logo3d = window.alxLogo3D;                 // set by the inline starter when WebGL is available
     if (logo3d && logo3d.then) {
-      logo3d.then(function (api) { api3d = api; if (!loader.isConnected) api.destroy(); else lift(0.2); },
+      logo3d.then(function (api) { api3d = api; if (!loader.isConnected) api.destroy(); else lift(0.45); },
                   function () { lift(0.2); });
-      setTimeout(function () { lift(0.1); }, 1600); // never hold the page longer than this
+      // slow connection: open the page with the letters; once the 3D logo is playing, let it finish
+      setTimeout(function () { if (!loader.classList.contains("is-3d")) lift(0.1); }, 4000);
+      setTimeout(function () { lift(0.1); }, 9000);
     } else {
       lift(0.4);
     }
