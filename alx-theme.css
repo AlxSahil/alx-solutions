@@ -1510,12 +1510,25 @@ body .s3-dg__cont { opacity: 1; }
 .s3-rw__small { height: auto; aspect-ratio: 1414 / 2000; }
 body .s3-rw__big { aspect-ratio: 16 / 9; } body .s3-rw__small { height: auto; aspect-ratio: 1414 / 2000; }
 body .s3-why__t1 img { height: auto; aspect-ratio: 16 / 9; }
-/* Services: four roles, one person */
-.alx-team .s3-team__card--1 { background: linear-gradient(#7FD6FA, #06AEEF); }
-.alx-team .s3-team__card--2 { background: linear-gradient(#0B3A63, #031428); }
-.alx-team .s3-team__card--3 { background: linear-gradient(#DCEBF5, #A9CBE0); }
-.alx-team .s3-team__card--4 { background: linear-gradient(#0788BD, #04506F); }
-.alx-team .s3-team__card img { object-position: center bottom; }
+/* Services: one person, all the qualities */
+body .alx-army { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 380px) minmax(0, 1fr); gap: clamp(28px, 4vw, 64px); align-items: center; }
+body .alx-army .s3-team__card { width: 100%; height: auto; aspect-ratio: 38 / 52; border-radius: 190px; background: linear-gradient(#7FD6FA, #06AEEF 60%, #0788BD); }
+body .alx-army .s3-team__card img { object-position: center bottom; }
+body .alx-army .s3-team__info { opacity: 1; transform: translate(-50%, 0); }
+.alx-qs { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
+.alx-qs a { display: block; padding: 18px 24px; border-radius: 20px; background: #fff; color: var(--m-black); box-shadow: 0 0 0 1px rgba(3,20,40,.07); transition: background .35s, color .35s, transform .45s var(--m-ease-out); }
+.alx-qs b { display: block; font: 700 26px/1.1 var(--ph); text-transform: uppercase; }
+.alx-qs small { display: block; margin-top: 5px; font-size: 15px; line-height: 1.4; color: #393C3E; transition: color .35s; }
+.alx-qs--l a { text-align: right; }
+.alx-qs a:is(:hover, :focus-visible) { background: var(--m-black); color: #fff; transform: translateX(6px); }
+.alx-qs--l a:is(:hover, :focus-visible) { transform: translateX(-6px); }
+.alx-qs a:is(:hover, :focus-visible) small { color: #C9DDEA; }
+@media (max-width: 991px) {
+  body .alx-army { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: start; }
+  body .alx-army .s3-team__card { grid-column: 1 / -1; order: -1; justify-self: center; width: min(100%, 320px); max-width: none; margin-bottom: 14px; }
+  .alx-qs--l a { text-align: left; }
+}
+@media (max-width: 560px) { body .alx-army { grid-template-columns: minmax(0, 1fr); } .alx-qs a { padding: 14px 20px; } .alx-qs b { font-size: 22px; } }
 body .s3-ts__img { background: radial-gradient(circle at 30% 20%, #5CCBF6, #06AEEF 45%, #04385A 100%); }
 body .s3-ts__img img { width: 88%; height: auto; aspect-ratio: 16 / 9; border-radius: 12px; border-width: 4px; }
 body .s3-why__t2 img { height: auto; min-height: 0; aspect-ratio: 1055 / 1491; }
