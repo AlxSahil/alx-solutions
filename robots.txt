@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alxsahil.github.io/alx-solutions/sitemap.xml
