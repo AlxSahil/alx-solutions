@@ -1493,9 +1493,35 @@ a.m-filter[aria-current] { background: var(--m-black); border-color: var(--m-bla
 @media (max-width: 1199px) { .s3-page .s3-hero__foot { margin-top: 28px; } }
 body .s3-head__t em, body .s3-team__t em, body .s3-blog__t2 em, body .oma-who__h3 em { color: #0585BA; }
 body .oma-award--o .oma-award__badge { color: var(--m-on); }
-body .s3-dg__cont { opacity: .68; }
-@media (max-width: 991px) { body .s3-dg__cont { opacity: 1; } }
-body .s3-dg__item:hover .s3-dg__cont, body .s3-dg__item:focus-within .s3-dg__cont { opacity: 1; }
+body .s3-dg__cont { opacity: 1; }
+.s3-dg__title, .s3-dg__tags { transition: opacity .4s; }
+@media (min-width: 992px) { .s3-dg__title { opacity: .5; } .s3-dg__tags { opacity: .7; } .s3-dg__item:is(:hover, :focus-within) :is(.s3-dg__title, .s3-dg__tags) { opacity: 1; } }
+/* Website thumbnails: the whole screenshot, never cropped */
+.m-pcard--web .m-pcard__media { aspect-ratio: auto; padding-top: 42px; background: #E3EDF4; }
+.m-pcard--web .m-pcard__media::before { content: ""; position: absolute; left: 16px; top: 17px; width: 8px; height: 8px; border-radius: 50%; background: #06AEEF; box-shadow: 14px 0 #9DB4C4, 28px 0 #9DB4C4; }
+.m-pcard--web .m-pcard__badge { left: auto; right: 8px; top: 8px; }
+.m-pcard--web .m-pcard__media img { display: block; height: auto; aspect-ratio: 16 / 9; object-fit: contain; object-position: center; }
+.m-pcard--web:hover .m-pcard__media img { transform: none; }
+.m-project__media { aspect-ratio: 16 / 9; }
+.m-project__media img { object-fit: contain; object-position: center; }
+.m-project:hover .m-project__media img { transform: scale(1.02); }
+.m-case-banner__media:not(.alx-cover) { aspect-ratio: 16 / 9; }
+.m-next__img, .s3-rw__big { aspect-ratio: 16 / 9; }
+.s3-rw__small { height: auto; aspect-ratio: 1414 / 2000; }
+body .s3-rw__big { aspect-ratio: 16 / 9; } body .s3-rw__small { height: auto; aspect-ratio: 1414 / 2000; }
+body .s3-why__t1 img { height: auto; aspect-ratio: 16 / 9; }
+/* Services: four roles, one person */
+.alx-team .s3-team__card--1 { background: linear-gradient(#7FD6FA, #06AEEF); }
+.alx-team .s3-team__card--2 { background: linear-gradient(#0B3A63, #031428); }
+.alx-team .s3-team__card--3 { background: linear-gradient(#DCEBF5, #A9CBE0); }
+.alx-team .s3-team__card--4 { background: linear-gradient(#0788BD, #04506F); }
+.alx-team .s3-team__card img { object-position: center bottom; }
+body .s3-ts__img { background: radial-gradient(circle at 30% 20%, #5CCBF6, #06AEEF 45%, #04385A 100%); }
+body .s3-ts__img img { width: 88%; height: auto; aspect-ratio: 16 / 9; border-radius: 12px; border-width: 4px; }
+body .s3-why__t2 img { height: auto; min-height: 0; aspect-ratio: 1055 / 1491; }
+body .s3-ts__h em, body .s3-ts__tag { color: #0585BA; }
+body .s3-ts__tag { color: #04709E; }
+body .s3-ts__who { padding: 14px 22px; }
 body .oma-wcard__num small { opacity: .72; }
 body .oma-sh .oma-sh__rot { color: var(--m-link); }
 body .oma-sh--center .oma-sh__rot { color: #7FD6FA; }
