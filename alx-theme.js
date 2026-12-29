@@ -208,7 +208,7 @@
         return;
       }
       var text = "Hello ALX, my name is " + name + "." + (service ? "\nService: " + service : "") + "\n\n" + msg;
-      var url = "https://wa.me/" + (form.dataset.waForm || "923136269547") + "?text=" + encodeURIComponent(text);
+      var url = "https://wa.me/" + (form.dataset.waForm || "923481935700") + "?text=" + encodeURIComponent(text);
       var link = document.createElement("a");
       link.href = url; link.target = "_blank"; link.rel = "noopener";
       link.textContent = "Open WhatsApp";
